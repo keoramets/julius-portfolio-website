@@ -1,5 +1,7 @@
 function toggleMenu() {
-  document.getElementById('menu').classList.toggle('active');
+  const menu = document.getElementById('menu');
+  const open = menu.classList.toggle('active');
+  document.getElementById('mobile-toggle').setAttribute('aria-expanded', String(open));
 }
 
 
@@ -8,7 +10,7 @@ const PROJECTS = {
     title: "Key Tracking System",
     company: "Indianapolis Airport Authority",
     description:
-      "Built a full-stack system to track physical keys issued to employees, including assignment history and status updates.",
+      "Developed a full-stack key-management application with employee assignments, status, history and reporting. Indianapolis Airport Authority reported an efficiency improvement of up to 90%.",
     tech: ["ASP.NET MVC", "SQL Server", "SSMS", "HTML", "CSS", "JavaScript"],
     images: [
       "./images/projects/keytracking/1.png",
@@ -28,7 +30,7 @@ const PROJECTS = {
       "./images/projects/ngroup/3.png"
     ]
   },
-  "a trophy business website": {
+  "a-trophy-business": {
     title: "A Trophy Business Website",
     company: "A Trophy Business",
     description:
@@ -57,9 +59,12 @@ const dotsWrap = document.getElementById("slideDots");
 
 let currentProject = null;
 let currentIndex = 0;
+let lastFocused = null;
 
 function openModal(projectKey) {
   currentProject = PROJECTS[projectKey];
+  if (!currentProject) return;
+  lastFocused = document.activeElement;
   currentIndex = 0;
 
   titleEl.textContent = currentProject.title;
@@ -76,6 +81,7 @@ function openModal(projectKey) {
   modal.classList.add("is-open");
   modal.setAttribute("aria-hidden", "false");
   document.body.style.overflow = "hidden";
+  closeBtn.focus();
 }
 
 function closeModal() {
@@ -83,6 +89,8 @@ function closeModal() {
   modal.setAttribute("aria-hidden", "true");
   document.body.style.overflow = "";
   currentProject = null;
+  if (lastFocused instanceof HTMLElement) lastFocused.focus();
+  lastFocused = null;
 }
 
 function setSlide(index) {
@@ -99,6 +107,8 @@ function renderSlides() {
   currentProject.images.forEach((_, i) => {
     const btn = document.createElement("button");
     btn.className = "dot";
+    btn.type = "button";
+    btn.setAttribute("aria-label", `Show screenshot ${i + 1}`);
     btn.addEventListener("click", () => setSlide(i));
     dotsWrap.appendChild(btn);
   });
@@ -107,6 +117,7 @@ function renderSlides() {
 function updateDots() {
   [...dotsWrap.children].forEach((dot, i) => {
     dot.classList.toggle("active", i === currentIndex);
+    dot.setAttribute("aria-current", i === currentIndex ? "true" : "false");
   });
 }
 
@@ -119,9 +130,10 @@ document.getElementById("projectsGrid").addEventListener("click", (e) => {
 
 // Enter key for accessibility
 document.getElementById("projectsGrid").addEventListener("keydown", (e) => {
-  if (e.key !== "Enter") return;
+  if (e.key !== "Enter" && e.key !== " ") return;
   const card = e.target.closest(".project-card");
   if (!card) return;
+  e.preventDefault();
   openModal(card.dataset.project);
 });
 
@@ -137,3 +149,29 @@ document.addEventListener("keydown", (e) => {
 });
 
 document.getElementById("year").textContent = new Date().getFullYear();
+
+// Project categories: all content remains visible if JavaScript is disabled.
+const filters = [...document.querySelectorAll(".project-filter button")];
+const projectCards = [...document.querySelectorAll("#projectsGrid [data-category]")];
+filters.forEach(button => button.addEventListener("click", () => {
+  const selected = button.dataset.filter;
+  filters.forEach(item => item.setAttribute("aria-pressed", String(item === button)));
+  projectCards.forEach(card => {
+    card.hidden = selected !== "all" && !card.dataset.category.split(" ").includes(selected);
+  });
+}));
+document.querySelectorAll("#menu a").forEach(link => link.addEventListener("click", () => {
+  document.getElementById("menu").classList.remove("active");
+  document.getElementById("mobile-toggle").setAttribute("aria-expanded", "false");
+}));
+document.getElementById("mobile-toggle").addEventListener("keydown", e => {
+  if (e.key === " ") { e.preventDefault(); toggleMenu(); }
+});
+document.addEventListener("keydown", e => {
+  if (e.key !== "Tab" || !modal.classList.contains("is-open")) return;
+  const focusable = [...modal.querySelectorAll("button:not([disabled]), a[href], [tabindex='0']")].filter(el => el.getClientRects().length);
+  const first = focusable[0], last = focusable[focusable.length - 1];
+  if (!first) return;
+  if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+  else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+});

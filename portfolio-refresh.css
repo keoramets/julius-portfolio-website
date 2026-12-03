@@ -1,0 +1,54 @@
+/* Portfolio expansion: responsive, accessible additions to the existing visual system. */
+html { scroll-behavior: smooth; }
+body { overflow-x: hidden; }
+main > .container { width: min(1440px, calc(100% - 40px)); }
+header { width: min(1440px, calc(100% - 40px)); }
+header nav ul { flex-wrap: wrap; }
+header nav ul li a { padding: 9px 12px; font-size: 0.94rem; }
+main section[id] { scroll-margin-top: 24px; }
+.skip-link { position: absolute; left: 12px; top: -100px; z-index: 10000; padding: 12px 18px; background: #fff; color: #133451; }
+.skip-link:focus { top: 12px; }
+:focus-visible { outline: 3px solid #075b9d; outline-offset: 4px; }
+.portfolio-highlights, .research-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.portfolio-highlights article { display: flex; flex-direction: column; gap: 8px; border: 1px solid #d5e4ef; background: #f2f8fc; border-radius: 20px; padding: 22px; }
+.portfolio-highlights strong { font-size: clamp(1.6rem, 3vw, 2.4rem); color: #144872; line-height: 1.15; }
+.portfolio-highlights span, .portfolio-highlights a { font-size: .95rem; }
+.portfolio-highlights a, .project-link { color: #075b9d; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.portfolio-section h2, .portfolio-contact h2 { font-size: clamp(2rem, 4vw, 3.4rem); }
+.portfolio-section h2 small, .portfolio-contact h2 small { font-size: .82rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; margin-bottom: .6rem; }
+.section-intro { max-width: 760px; margin: 0 auto 28px; text-align: center; color: #526477; font-size: 1rem; }
+.research-card, .portfolio-project { background: #fff; border: 1px solid #dce6ee; border-radius: 20px; padding: 24px; color: #384047; font-size: .97rem; line-height: 1.65; min-width: 0; overflow-wrap: anywhere; }
+.research-card h3, .portfolio-project h3 { font-size: 1.4rem; line-height: 1.3; margin: 8px 0 12px; }
+.research-card p, .portfolio-project p { margin: 0 0 14px; }
+.research-card h4 { font-size: 1.02rem; margin: 16px 0 8px; }
+.eyebrow { color: #526477; font-size: .78rem; letter-spacing: .03em; font-weight: 700; }
+.stage-label { display: inline-block; background: #e8f3fb; color: #164d75; border-radius: 8px; padding: 6px 10px; font-size: .82rem; font-weight: 700; line-height: 1.4; margin-bottom: 14px; }
+.stage-list { padding-left: 20px; margin-bottom: 16px; }
+.stage-list li { margin: 0 0 7px; }
+.portfolio-project { display: flex; flex-direction: column; align-items: flex-start; }
+.portfolio-project .project-tags { margin-top: auto; padding-top: 10px; }
+.portfolio-project .project-link { margin-top: 15px; }
+.project-filter { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+.project-filter button { font: inherit; font-size: .9rem; border: 1px solid #c6d8e6; border-radius: 999px; background: #fff; color: #164d75; padding: 9px 16px; cursor: pointer; }
+.project-filter button[aria-pressed="true"] { background: #164d75; color: #fff; border-color: #164d75; }
+#projectsGrid [hidden] { display: none !important; }
+.press-source { display: flex; flex-direction: column; gap: 6px; padding: 16px; border: 1px solid #dce6ee; border-radius: 12px; font-size: .9rem; background: #f6fafc; color: #164d75; overflow-wrap: anywhere; }
+.press-source span { color: #526477; font-size: .8rem; }
+#pressGrid { grid-template-columns: 1fr; }
+.portfolio-contact { background: #eaf4fc; border-radius: 24px; padding: 24px; text-align: center; }
+.portfolio-contact p { font-size: 1rem; max-width: 700px; margin: 0 auto 16px; }
+.contact-links { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin: 18px 0; }
+.portfolio-contact .small-note { color: #526477; font-size: .82rem; }
+.modal-panel { max-height: calc(100dvh - 40px); overflow-y: auto; margin: 20px auto; }
+.modal-close { z-index: 2; background: #fff; border-radius: 50%; width: 38px; height: 38px; }
+@media(max-width: 1000px) { .research-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media(max-width: 640px) {
+  main > .container, header { width: calc(100% - 24px); }
+  .portfolio-highlights, .research-grid { grid-template-columns: 1fr; }
+  .research-card, .portfolio-project { padding: 18px; }
+  .portfolio-contact { padding: 16px; }
+  .hero .hero-yellow img { margin-top: 0; }
+  .modal-panel { max-height: calc(100dvh - 24px); margin: 12px auto; }
+  .project-filter { justify-content: flex-start; }
+}
+@media(prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } .logos .track { animation: none !important; } }
