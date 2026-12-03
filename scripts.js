@@ -22,7 +22,7 @@ const PROJECTS = {
     title: "Simulation Dashboard UI",
     company: "nGroup",
     description:
-      "Built the frontend and Node/Express server that helps users interact with simulation workflows and view key outputs in a usable interface.",
+      "Built the frontend and Node/Express server for labor-management process simulation and digital twin workflows. Designed interfaces for interacting with simulation workflows, visualizing outputs and supporting operational analysis, alongside exploration of Python-based data processing.",
     tech: ["HTML", "CSS", "JavaScript", "Node.js", "Express.js"],
     images: [
       "./images/projects/ngroup/1.png",
