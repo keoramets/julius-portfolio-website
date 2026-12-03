@@ -52,3 +52,7 @@ main section[id] { scroll-margin-top: 24px; }
   .project-filter { justify-content: flex-start; }
 }
 @media(prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } .logos .track { animation: none !important; } }
+
+/* A single featured research entry should fill a comfortable reading width. */
+.research-grid.research-grid-single { grid-template-columns: minmax(0, 1fr); max-width: 960px; margin: 0 auto; }
+.portfolio-project .small-note { margin-top: 14px; margin-bottom: 0; font-size: .8rem; color: #526477; }
