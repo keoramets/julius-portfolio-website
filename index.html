@@ -115,7 +115,7 @@
       <section class="container portfolio-highlights" aria-label="Professional highlights">
         <article><strong>2026</strong><span>Indiana College Work-Based Learner of the Year</span><a href="#press">Award and press</a></article>
         <article><strong>Up to 90%</strong><span>Efficiency improvement reported by the airport for the key-tracking project</span><a href="https://www.ind.com/about/media/media-releases/indy-airport-intern-recognized-for-developing-new-tech-tool">Official announcement</a></article>
-        <article><strong>Applied AI</strong><span>Computer vision and retrieval-augmented generation research</span><a href="#research">Research progress</a></article>
+        <article><strong>Applied AI</strong><span>TurtleID · Computer vision research</span><a href="#research">Research progress</a></article>
       </section>
       <section class="logos container">
         <div class="marquee">
@@ -194,7 +194,7 @@
               I am a software engineering student and developer based in Indiana. I enjoy turning operational problems into usable digital products, combining interface design, database modeling, backend development and user support.
             </p>
             <p>
-              My experience includes enterprise applications at Indianapolis Airport Authority, simulation interfaces at nGroup, campus IT support and independent product development. I am exploring how local AI can support research and education without continuous internet access.
+              My experience includes enterprise applications at Indianapolis Airport Authority, simulation interfaces at nGroup, campus IT support and independent product development. My interdisciplinary research explores individual turtle identification using computer vision and offline AI.
             </p>
           </div>
         </div>
@@ -360,8 +360,8 @@
       </section>
       <section id="research" class="container portfolio-section">
         <h2><small>Applied AI &amp; interdisciplinary work</small>Research &amp; Innovation</h2>
-        <p class="section-intro">Research and development notes as of December 2026. Stages reflect reported progress, not final evaluation results.</p>
-        <div class="research-grid">
+        <p class="section-intro">TurtleID research progress as of December 2026. Stages reflect reported progress, not final evaluation results.</p>
+        <div class="research-grid research-grid-single">
           <article class="research-card" id="turtleid">
             <p class="eyebrow">AI Research Fellows · Biology collaboration</p><h3>TurtleID</h3>
             <span class="stage-label">Active research · dataset and application development</span>
@@ -376,27 +376,6 @@
             <h4>Research collaborators</h4><p>Dr. Benjamin O’Neill (biology research lead); Andrew Rosner (AI Research Fellows program); Jessica Mahoney (literature review and documentation support); Andrew Angler (industry AI/ML guidance). My focus is AI research and software development.</p>
             <div class="project-tags"><span class="tag">Computer vision</span><span class="tag">Android</span><span class="tag">Offline inference</span></div>
           </article>
-          <article class="research-card" id="rag-research">
-            <p class="eyebrow">Applied AI · Senior project</p><h3>Local document intelligence</h3>
-            <span class="stage-label">Prototype built · successor development</span>
-            <p><strong>Objective:</strong> Make document collections searchable through natural-language questions, with retrieval evidence and locally hosted models.</p>
-            <p>The initial ASP.NET MVC prototype implemented document ingestion, text extraction, chunking, embeddings, retrieval-augmented answers and persistent chat sessions. My senior-project direction explores PostgreSQL, Express, React, Node.js and Python.</p>
-            <h4>Progress and next steps</h4><ol class="stage-list">
-              <li><strong>Implemented in prototype:</strong> ingestion, retrieval and chat with sources.</li>
-              <li><strong>Implemented in prototype:</strong> processing service, archive/restore and failed-document handling.</li>
-              <li><strong>In development:</strong> successor architecture and user experience.</li>
-              <li><strong>Planned:</strong> evaluation of retrieval quality, usability and deployment readiness.</li>
-            </ol>
-            <p>Internal documents and operational configuration are excluded from this public description.</p>
-            <div class="project-tags"><span class="tag">RAG</span><span class="tag">Ollama</span><span class="tag">Embeddings</span><span class="tag">PostgreSQL</span></div>
-          </article>
-          <article class="research-card" id="learning-platform">
-            <p class="eyebrow">Independent exploration · Education technology</p><h3>Offline AI learning platform</h3>
-            <span class="stage-label">Concept and architecture</span>
-            <p>Exploring a low-cost learning environment for communities with unreliable connectivity. The proposed architecture combines a Raspberry Pi, small display, battery and solar charging with a containerized web application and local AI.</p>
-            <h4>Next steps</h4><p>Prototype offline content, measure hardware and energy requirements, and evaluate local AI on constrained devices. No deployment or learning outcomes are claimed.</p>
-            <div class="project-tags"><span class="tag">Raspberry Pi</span><span class="tag">SQLite</span><span class="tag">React</span><span class="tag">Express</span><span class="tag">Docker</span></div>
-          </article>
         </div>
       </section>
       <section class="projects container" id="projects">
@@ -406,7 +385,7 @@
         </h2>
 
         <div class="project-filter" role="group" aria-label="Filter projects">
-          <button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="frontend" aria-pressed="false">Frontend</button><button type="button" data-filter="fullstack" aria-pressed="false">Full-stack</button><button type="button" data-filter="ai" aria-pressed="false">AI / Research</button><button type="button" data-filter="infrastructure" aria-pressed="false">Infrastructure</button>
+          <button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="frontend" aria-pressed="false">Frontend</button><button type="button" data-filter="fullstack" aria-pressed="false">Full-stack</button><button type="button" data-filter="ai" aria-pressed="false">AI / Research</button>
         </div><div class="projects-grid" id="projectsGrid">
           
           <article class="project-card" data-project="keytracking" data-category="fullstack frontend" role="button" aria-haspopup="dialog" tabindex="0">
@@ -446,16 +425,16 @@
               <h3>Simulation Dashboard UI</h3>
               <p class="project-company">nGroup</p>
               <p class="project-desc">
-                Frontend + Node/Express server to visualize simulation outputs
-                and workflows.
+                Frontend and Node/Express server for labor-management process simulation and digital twin workflows, with interfaces for visualizing simulation outputs and supporting operational analysis.
               </p>
 
               <div class="project-tags">
                 <span class="tag">HTML</span>
                 <span class="tag">CSS</span>
                 <span class="tag">JavaScript</span>
-                <span class="tag">Node</span>
-                <span class="tag">Express</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">Express.js</span>
+                <span class="tag">Process simulation</span>
               </div>
             </div>
           </article>
@@ -488,16 +467,22 @@
               </div>
             </div>
           </article>
-        <article class="portfolio-project" data-category="ai fullstack"><p class="eyebrow">Applied AI · Prototype / successor development</p><h3>Local document intelligence</h3><p>Document question-answering with local models, embeddings, persistent conversations and source attribution.</p><div class="project-tags"><span class="tag">RAG</span><span class="tag">ASP.NET</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span></div><a class="project-link" href="#rag-research">Read more</a></article>
-<article class="portfolio-project" data-category="ai frontend"><p class="eyebrow">AI Research Fellows · In development</p><h3>TurtleID Android research app</h3><p>Field capture, encounter metadata and offline image comparison for individual turtle identification. Evaluation is planned.</p><div class="project-tags"><span class="tag">Computer vision</span><span class="tag">Android</span><span class="tag">Offline AI</span></div><a class="project-link" href="#turtleid">Read more</a></article>
-<article class="portfolio-project" data-category="frontend fullstack"><p class="eyebrow">Global Alfabet · Independent PropTech project</p><h3>Alpha Maps</h3><p>Interactive estate visualization designed around CAD/DWG-derived plot data, availability, dimensions, pricing and payment plans.</p><div class="project-tags"><span class="tag">Interactive maps</span><span class="tag">Structured data</span><span class="tag">Web UI</span></div><a class="project-link" href="https://maps.globalalfabet.com/">Project website</a></article>
-<article class="portfolio-project" data-category="frontend fullstack"><p class="eyebrow">Global Alfabet · Independent PropTech project</p><h3>Alpha Finder</h3><p>Property discovery and comparison initiative focused on indexing property information and supporting buyer decisions.</p><div class="project-tags"><span class="tag">Search</span><span class="tag">Property data</span><span class="tag">Web UI</span></div><a class="project-link" href="https://finda.globalalfabet.com/">Project website</a></article>
-<article class="portfolio-project" data-category="ai fullstack infrastructure"><p class="eyebrow">Independent concept</p><h3>Offline AI learning platform</h3><p>Proposed small-computer learning platform with local content and AI, designed for limited connectivity.</p><div class="project-tags"><span class="tag">Raspberry Pi</span><span class="tag">React</span><span class="tag">SQLite</span><span class="tag">Docker</span></div><a class="project-link" href="#learning-platform">Read more</a></article>
-<article class="portfolio-project" data-category="infrastructure"><p class="eyebrow">Independent infrastructure practice</p><h3>Personal homelab</h3><p>Hands-on self-hosting, virtualization, containers, reverse proxies, remote access and monitoring.</p><div class="project-tags"><span class="tag">Proxmox</span><span class="tag">Docker</span><span class="tag">Tailscale</span><span class="tag">Grafana</span></div></article>
-<article class="portfolio-project" data-category="infrastructure frontend"><p class="eyebrow">Aviation technology · Professional experience</p><h3>Flight information &amp; airline IT</h3><p>Flight-display work, airline onboarding and operational IT troubleshooting; on-site coordination with an aviation software vendor.</p><div class="project-tags"><span class="tag">Operational IT</span><span class="tag">Displays</span><span class="tag">Troubleshooting</span></div><a class="project-link" href="#experience">Read more</a></article>
-<article class="portfolio-project" data-category="fullstack"><p class="eyebrow">Independent software project</p><h3>Choga Finance</h3><p>Personal finance application project using Node.js and SQLite to explore transaction and budget management.</p><div class="project-tags"><span class="tag">Node.js</span><span class="tag">SQLite</span></div></article>
-<article class="portfolio-project" data-category="fullstack frontend"><p class="eyebrow">nGroup / applied software experience</p><h3>Process simulation &amp; digital twin exploration</h3><p>Web-based simulation workflows and analysis, using Node/Express interfaces and Python data-processing exploration.</p><div class="project-tags"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">Python</span><span class="tag">pandas</span></div></article>
-<article class="portfolio-project" data-category="frontend"><p class="eyebrow">Professional learning · Fall 2026</p><h3>CodePath Web Development</h3><p>Frontend development coursework and dashboard projects using React, JavaScript and data-driven interfaces.</p><div class="project-tags"><span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">Data visualization</span></div></article>
+        <article class="portfolio-project" data-category="ai fullstack frontend">
+            <p class="eyebrow">Indianapolis Airport Authority · Applied AI project</p>
+            <h3>IAA Knowledge Base</h3>
+            <p>An AI-assisted knowledge base prototype designed to make information easier to find through natural-language questions and source-referenced responses. My contribution focuses on application development, search and the user experience.</p>
+            <div class="project-tags"><span class="tag">ASP.NET MVC</span><span class="tag">Retrieval-augmented generation</span><span class="tag">SQL Server</span></div>
+            <p class="small-note">Public overview only. Internal documents, data, screenshots and system details are not shared.</p>
+          </article>
+<article class="portfolio-project" data-category="ai frontend"><p class="eyebrow">AI Research Fellows · In development</p><h3>TurtleID</h3><p>Field capture, encounter metadata and offline image comparison for individual turtle identification. Evaluation is planned.</p><div class="project-tags"><span class="tag">Computer vision</span><span class="tag">Android</span><span class="tag">Offline AI</span></div><a class="project-link" href="#turtleid">Read more</a></article>
+
+
+
+
+
+
+
+
         </div></section>
       <section id="education" class="container portfolio-section"><h2><small>Academic background</small>Education &amp; Honors</h2>
         <div class="research-grid">
