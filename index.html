@@ -11,9 +11,18 @@
       rel="stylesheet"
     />
     <link rel="icon" type="image/png" href="./images/favicon.png" />
-    <title>Julius Choga - Portfolio</title>
+    <title>Julius Choga | Software Engineering &amp; Applied AI</title>
+    <meta name="description" content="Julius Choga — software engineering, frontend development, aviation technology, applied AI research and project case studies." />
+    <link rel="canonical" href="https://keoramets.github.io/julius-portfolio-website/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Julius Choga | Software Engineering &amp; Research" />
+    <meta property="og:description" content="Award-recognized software development, aviation IT, applied AI research and independent projects." />
+    <meta property="og:url" content="https://keoramets.github.io/julius-portfolio-website/" />
+    <meta property="og:image" content="https://keoramets.github.io/julius-portfolio-website/images/hero-image.png" />
+    <link rel="stylesheet" href="portfolio-refresh.css" />
   </head>
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <header>
       <a href="#" class="logo-holder">
         <div class="logo">J</div>
@@ -23,9 +32,12 @@
       <nav>
         <ul id="menu">
           <li><a href="#" class="button btn">Home</a></li>
-          <li><a href="#skills" class="button btn">Skills</a></li>
+          <li><a href="#experience" class="button btn">Experience</a></li>
+          <li><a href="#research" class="button btn">Research</a></li>
+          <li><a href="#education" class="button btn">Education</a></li>
+          <li><a href="#press" class="button btn">Awards</a></li>
           <li><a href="#projects" class="button btn">Projects</a></li>
-          <!-- <li><a href="#chat-bot" class="button btn bot">Chat Bot</a></li> -->
+          
           <li>
             <a href="mailto:choganyasha7@gmail.com" class="button"
               >Contact Me</a
@@ -36,7 +48,7 @@
           href="#"
           id="mobile-toggle"
           class="mobile-toggle"
-          onclick="toggleMenu()"
+          aria-label="Toggle navigation" aria-controls="menu" aria-expanded="false" role="button" onclick="toggleMenu(); return false;"
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -55,7 +67,7 @@
       </nav>
     </header>
 
-    <main>
+    <main id="main">
       <section class="hero container">
         <div class="hero-blue">
           <div>
@@ -64,17 +76,12 @@
               Julius Choga
             </h1>
             <p>
-              Web Developer and UI/UX designer passionate about creating
-              seamless digital experiences. My main stack includes HTML, CSS,
-              JavaScript, React, Node.js, and Express.js.
-              <span
-                >I'm deeply interested in topics like AI, robotics, and
-                innovative technology.</span
-              >
+              Software engineering student at Franklin College, with degree requirements completed and conferral anticipated in December 2026. I build usable web applications, enterprise software and applied AI tools, with professional experience in aviation technology and IT support.
+              <span>My engineering interests span frontend, full-stack and backend development, with a focus on usable interfaces and reliable systems.</span>
             </p>
             <div class="call-to-action">
-              <a href="./julius-choga-resume-2025.pdf" class="button black">
-                View Resume
+              <a href="#experience" class="button black">
+                Explore my work
               </a>
               <a href="mailto:choganyasha7@gmail.com" class="button white">
                 Contact Me
@@ -104,6 +111,11 @@
             width="100%"
           />
         </div>
+      </section>
+      <section class="container portfolio-highlights" aria-label="Professional highlights">
+        <article><strong>2026</strong><span>Indiana College Work-Based Learner of the Year</span><a href="#press">Award and press</a></article>
+        <article><strong>Up to 90%</strong><span>Efficiency improvement reported by the airport for the key-tracking project</span><a href="https://www.ind.com/about/media/media-releases/indy-airport-intern-recognized-for-developing-new-tech-tool">Official announcement</a></article>
+        <article><strong>Applied AI</strong><span>Computer vision and retrieval-augmented generation research</span><a href="#research">Research progress</a></article>
       </section>
       <section class="logos container">
         <div class="marquee">
@@ -164,35 +176,31 @@
               <li>HTML</li>
               <li>CSS</li>
               <li>JavaScript</li>
-              <li>Bootstrap</li>
+              <li>Bootstrap</li><li>React</li><li>Responsive UI</li>
             </ul>
             <h3>Backend</h3>
             <ul>
               <li>Node.js</li>
               <li>Express.js</li>
-              <!-- <li>MongoDB</li> -->
+              
               <li>Python</li>
               <li>SQL</li>
-              <li>ASP.NET MVC</li>
-            </ul>
+              <li>ASP.NET MVC</li><li>C#</li><li>SQL Server / SSMS</li><li>PostgreSQL</li></ul>
+            <h3>AI &amp; infrastructure</h3><ul><li>Ollama</li><li>Embeddings &amp; RAG</li><li>Python</li><li>Docker</li><li>Proxmox</li><li>Git</li><li>Tailscale</li></ul>
           </div>
           <div class="right-column">
             <h3>A bit about me</h3>
             <p>
-              Hi I'm Julius a web developer and UI/UX designer passionate about
-              creating seamless digital experiences. My main stack includes
-              HTML, CSS, JavaScript, React, Node.js, and Express.js.
+              I am a software engineering student and developer based in Indiana. I enjoy turning operational problems into usable digital products, combining interface design, database modeling, backend development and user support.
             </p>
             <p>
-              I am currently working on the Meta Frontend Developer Professional
-              Certificate project that covers the following topics: HTML, CSS,
-              JavaScript,Bootstrap, React, and UI/UX design.
+              My experience includes enterprise applications at Indianapolis Airport Authority, simulation interfaces at nGroup, campus IT support and independent product development. I am exploring how local AI can support research and education without continuous internet access.
             </p>
           </div>
         </div>
       </section>
 
-      <section class="work-experience container">
+      <section class="work-experience container" id="experience">
         <h2>
           <small>Recent</small>
           Work Experience
@@ -209,10 +217,10 @@
                 <figcaption>Indianapolis Airport Authority</figcaption>
               </div>
             </figure>
-            <h3>Full-Stack Developer Intern-Part-Time</h3>
+            <h3>Full-Stack Developer Intern (Part-time)</h3>
             <div>
               Indianapolis Airport Authority, Indianapolis, IN: <br />
-              12/2025 – Present
+              Dec 15, 2025 – Present
             </div>
             <p>
               Build and maintain full-stack web applications using ASP.NET MVC,
@@ -220,8 +228,7 @@
               operations.
             </p>
             <p>
-              Design databases, backend logic, and user interfaces for
-              applications used by multiple departments across the airport.
+              Design databases, backend logic and interfaces for airport applications. Since December 2025, I have also provided operational IT support for Aer Lingus, JetBlue and Avelo, and coordinated on-site hardware troubleshooting with AeroCloud.
             </p>
           </article>
 
@@ -265,13 +272,10 @@
               05/2025 – 08/2025
             </div>
             <p>
-              Built a Key Tracking System using ASP.Net Core MVC & SQL Server to
-              allow a department track physical keys issued to employees and the
-              status of the keys.
+              Developed a key-tracking application using ASP.NET Core MVC and SQL Server, with a centralized database, staff-facing interface and employee training. The airport reported an efficiency improvement of up to 90%.
             </p>
             <p>
-              Also did various tasks in network engineering, help desk and
-              cybersecurity.
+              Also supported networking, help desk and cybersecurity tasks. This internship led to recognition as the 2026 Indiana College Work-Based Learner of the Year.
             </p>
           </article>
           <article>
@@ -311,7 +315,7 @@
             <h3>IT Support Technician</h3>
             <div>
               Franklin College: <br />
-              03/2024 - Current
+              From March 2024
             </div>
             <p>
               I repair, troubleshoot, image, and re-image computer systems while
@@ -324,25 +328,7 @@
             </p>
           </article>
 
-          <!-- <article>
-            <figure>
-              <div>
-                <img
-                  src="./images/trophy-business.jpg"
-                  alt="Trophy Business"
-                  width="100%"
-                />
-                <figcaption>Center For Tech Innovation</figcaption>
-              </div>
-            </figure>
-            <h3>Digital Fluency Intern</h3>
-            <div>Center For Tech Innovation: <br> 08/2023 – Current</div>
-            <p>
-              Design and develop a modern, responsive website to showcase the
-              company’s products and services using HTML, CSS, JavaScript, Git
-              and Adobe XD.
-            </p>
-          </article> -->
+          
 
           <article>
             <figure>
@@ -372,15 +358,58 @@
           </article>
         </div>
       </section>
+      <section id="research" class="container portfolio-section">
+        <h2><small>Applied AI &amp; interdisciplinary work</small>Research &amp; Innovation</h2>
+        <p class="section-intro">Research and development notes as of December 2026. Stages reflect reported progress, not final evaluation results.</p>
+        <div class="research-grid">
+          <article class="research-card" id="turtleid">
+            <p class="eyebrow">AI Research Fellows · Biology collaboration</p><h3>TurtleID</h3>
+            <span class="stage-label">Active research · dataset and application development</span>
+            <p><strong>Question:</strong> Is a turtle photographed in a new field encounter the same individual as one observed previously?</p>
+            <p>Exploring image matching for individual eastern box turtles using shell appearance. The intended Android workflow supports photographs, encounter metadata, model selection and offline comparison against prior sightings.</p>
+            <h4>Progress and next steps</h4><ol class="stage-list">
+              <li><strong>Defined:</strong> re-identification problem and field workflow.</li>
+              <li><strong>In progress:</strong> literature review and dataset organization.</li>
+              <li><strong>Development:</strong> Android application and model experimentation.</li>
+              <li><strong>Planned:</strong> offline inference integration, accuracy evaluation and field validation.</li>
+            </ol>
+            <h4>Research collaborators</h4><p>Dr. Benjamin O’Neill (biology research lead); Andrew Rosner (AI Research Fellows program); Jessica Mahoney (literature review and documentation support); Andrew Angler (industry AI/ML guidance). My focus is AI research and software development.</p>
+            <div class="project-tags"><span class="tag">Computer vision</span><span class="tag">Android</span><span class="tag">Offline inference</span></div>
+          </article>
+          <article class="research-card" id="rag-research">
+            <p class="eyebrow">Applied AI · Senior project</p><h3>Local document intelligence</h3>
+            <span class="stage-label">Prototype built · successor development</span>
+            <p><strong>Objective:</strong> Make document collections searchable through natural-language questions, with retrieval evidence and locally hosted models.</p>
+            <p>The initial ASP.NET MVC prototype implemented document ingestion, text extraction, chunking, embeddings, retrieval-augmented answers and persistent chat sessions. My senior-project direction explores PostgreSQL, Express, React, Node.js and Python.</p>
+            <h4>Progress and next steps</h4><ol class="stage-list">
+              <li><strong>Implemented in prototype:</strong> ingestion, retrieval and chat with sources.</li>
+              <li><strong>Implemented in prototype:</strong> processing service, archive/restore and failed-document handling.</li>
+              <li><strong>In development:</strong> successor architecture and user experience.</li>
+              <li><strong>Planned:</strong> evaluation of retrieval quality, usability and deployment readiness.</li>
+            </ol>
+            <p>Internal documents and operational configuration are excluded from this public description.</p>
+            <div class="project-tags"><span class="tag">RAG</span><span class="tag">Ollama</span><span class="tag">Embeddings</span><span class="tag">PostgreSQL</span></div>
+          </article>
+          <article class="research-card" id="learning-platform">
+            <p class="eyebrow">Independent exploration · Education technology</p><h3>Offline AI learning platform</h3>
+            <span class="stage-label">Concept and architecture</span>
+            <p>Exploring a low-cost learning environment for communities with unreliable connectivity. The proposed architecture combines a Raspberry Pi, small display, battery and solar charging with a containerized web application and local AI.</p>
+            <h4>Next steps</h4><p>Prototype offline content, measure hardware and energy requirements, and evaluate local AI on constrained devices. No deployment or learning outcomes are claimed.</p>
+            <div class="project-tags"><span class="tag">Raspberry Pi</span><span class="tag">SQLite</span><span class="tag">React</span><span class="tag">Express</span><span class="tag">Docker</span></div>
+          </article>
+        </div>
+      </section>
       <section class="projects container" id="projects">
         <h2>
           <small>Featured</small>
           Projects
         </h2>
 
-        <div class="projects-grid" id="projectsGrid">
-          <!-- Card 1 -->
-          <article class="project-card" data-project="keytracking" tabindex="0">
+        <div class="project-filter" role="group" aria-label="Filter projects">
+          <button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="frontend" aria-pressed="false">Frontend</button><button type="button" data-filter="fullstack" aria-pressed="false">Full-stack</button><button type="button" data-filter="ai" aria-pressed="false">AI / Research</button><button type="button" data-filter="infrastructure" aria-pressed="false">Infrastructure</button>
+        </div><div class="projects-grid" id="projectsGrid">
+          
+          <article class="project-card" data-project="keytracking" data-category="fullstack frontend" role="button" aria-haspopup="dialog" tabindex="0">
             <div class="project-thumb">
               <img
                 src="./images/projects/keytracking/cover.png"
@@ -404,8 +433,8 @@
             </div>
           </article>
 
-          <!-- Card 2 -->
-          <article class="project-card" data-project="ngroup-ui" tabindex="0">
+          
+          <article class="project-card" data-project="ngroup-ui" data-category="fullstack frontend" role="button" aria-haspopup="dialog" tabindex="0">
             <div class="project-thumb">
               <img
                 src="./images/projects/ngroup/cover.png"
@@ -431,10 +460,10 @@
             </div>
           </article>
 
-          <!-- Card 3 (A Trophy Business) -->
+          
           <article
             class="project-card"
-            data-project="a-trophy-business"
+            data-project="a-trophy-business" data-category="frontend" role="button" aria-haspopup="dialog"
             tabindex="0"
           >
             <div class="project-thumb">
@@ -459,10 +488,24 @@
               </div>
             </div>
           </article>
-        </div>
-      </section>
-
-      <!-- Overlay / Modal -->
+        <article class="portfolio-project" data-category="ai fullstack"><p class="eyebrow">Applied AI · Prototype / successor development</p><h3>Local document intelligence</h3><p>Document question-answering with local models, embeddings, persistent conversations and source attribution.</p><div class="project-tags"><span class="tag">RAG</span><span class="tag">ASP.NET</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span></div><a class="project-link" href="#rag-research">Read more</a></article>
+<article class="portfolio-project" data-category="ai frontend"><p class="eyebrow">AI Research Fellows · In development</p><h3>TurtleID Android research app</h3><p>Field capture, encounter metadata and offline image comparison for individual turtle identification. Evaluation is planned.</p><div class="project-tags"><span class="tag">Computer vision</span><span class="tag">Android</span><span class="tag">Offline AI</span></div><a class="project-link" href="#turtleid">Read more</a></article>
+<article class="portfolio-project" data-category="frontend fullstack"><p class="eyebrow">Global Alfabet · Independent PropTech project</p><h3>Alpha Maps</h3><p>Interactive estate visualization designed around CAD/DWG-derived plot data, availability, dimensions, pricing and payment plans.</p><div class="project-tags"><span class="tag">Interactive maps</span><span class="tag">Structured data</span><span class="tag">Web UI</span></div><a class="project-link" href="https://maps.globalalfabet.com/">Project website</a></article>
+<article class="portfolio-project" data-category="frontend fullstack"><p class="eyebrow">Global Alfabet · Independent PropTech project</p><h3>Alpha Finder</h3><p>Property discovery and comparison initiative focused on indexing property information and supporting buyer decisions.</p><div class="project-tags"><span class="tag">Search</span><span class="tag">Property data</span><span class="tag">Web UI</span></div><a class="project-link" href="https://finda.globalalfabet.com/">Project website</a></article>
+<article class="portfolio-project" data-category="ai fullstack infrastructure"><p class="eyebrow">Independent concept</p><h3>Offline AI learning platform</h3><p>Proposed small-computer learning platform with local content and AI, designed for limited connectivity.</p><div class="project-tags"><span class="tag">Raspberry Pi</span><span class="tag">React</span><span class="tag">SQLite</span><span class="tag">Docker</span></div><a class="project-link" href="#learning-platform">Read more</a></article>
+<article class="portfolio-project" data-category="infrastructure"><p class="eyebrow">Independent infrastructure practice</p><h3>Personal homelab</h3><p>Hands-on self-hosting, virtualization, containers, reverse proxies, remote access and monitoring.</p><div class="project-tags"><span class="tag">Proxmox</span><span class="tag">Docker</span><span class="tag">Tailscale</span><span class="tag">Grafana</span></div></article>
+<article class="portfolio-project" data-category="infrastructure frontend"><p class="eyebrow">Aviation technology · Professional experience</p><h3>Flight information &amp; airline IT</h3><p>Flight-display work, airline onboarding and operational IT troubleshooting; on-site coordination with an aviation software vendor.</p><div class="project-tags"><span class="tag">Operational IT</span><span class="tag">Displays</span><span class="tag">Troubleshooting</span></div><a class="project-link" href="#experience">Read more</a></article>
+<article class="portfolio-project" data-category="fullstack"><p class="eyebrow">Independent software project</p><h3>Choga Finance</h3><p>Personal finance application project using Node.js and SQLite to explore transaction and budget management.</p><div class="project-tags"><span class="tag">Node.js</span><span class="tag">SQLite</span></div></article>
+<article class="portfolio-project" data-category="fullstack frontend"><p class="eyebrow">nGroup / applied software experience</p><h3>Process simulation &amp; digital twin exploration</h3><p>Web-based simulation workflows and analysis, using Node/Express interfaces and Python data-processing exploration.</p><div class="project-tags"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">Python</span><span class="tag">pandas</span></div></article>
+<article class="portfolio-project" data-category="frontend"><p class="eyebrow">Professional learning · Fall 2026</p><h3>CodePath Web Development</h3><p>Frontend development coursework and dashboard projects using React, JavaScript and data-driven interfaces.</p><div class="project-tags"><span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">Data visualization</span></div></article>
+        </div></section>
+      <section id="education" class="container portfolio-section"><h2><small>Academic background</small>Education &amp; Honors</h2>
+        <div class="research-grid">
+          <article class="research-card"><p class="eyebrow">Franklin College · Indiana</p><h3>Software Engineering</h3><p>Degree requirements completed; awaiting official conferral, December 2026.</p><p>Coursework: software engineering, database development, discrete mathematics, cybersecurity, web development, data science and programming languages.</p></article>
+          <article class="research-card"><p class="eyebrow">Earlier undergraduate study</p><h3>University of Indianapolis</h3><p>Previously studied at the University of Indianapolis before transferring to Franklin College.</p></article>
+          <article class="research-card"><p class="eyebrow">Recognition</p><h3>Academic honors</h3><p>President’s List (Fall 2023, 4.0 term GPA); Dean’s List (two recognitions); Computing Excellence Award (April 2024).</p></article>
+          <article class="research-card"><p class="eyebrow">Campus involvement</p><h3>Digital fluency &amp; STEM education</h3><p>Student technology support and digital fluency experience at Franklin College, including emerging technologies such as 3D printing and virtual reality. STEM camp instruction at Code Ninjas.</p></article>
+        </div></section>
       <div class="project-modal" id="projectModal" aria-hidden="true">
         <div class="modal-backdrop" id="modalBackdrop"></div>
 
@@ -477,7 +520,7 @@
           </button>
 
           <div class="modal-body">
-            <!-- Left: slideshow -->
+            
             <div class="modal-left">
               <div class="slideshow">
                 <button
@@ -488,7 +531,7 @@
                   ‹
                 </button>
 
-                <img id="slideImage" src="" alt="Project screenshot" />
+                <img id="slideImage" alt="Project screenshot" />
 
                 <button
                   class="slide-btn next"
@@ -502,7 +545,7 @@
               <div class="slide-dots" id="slideDots"></div>
             </div>
 
-            <!-- Right: details -->
+            
             <div class="modal-right">
               <h3 class="modal-title" id="modalTitle"></h3>
               <p class="modal-subtitle" id="modalCompany"></p>
@@ -522,7 +565,7 @@
         </h2>
 
         <div class="certs-grid">
-          <!-- Card 1 -->
+          
           <article class="cert-card">
             <div class="cert-thumb">
               <img
@@ -532,7 +575,7 @@
             </div>
 
             <div class="cert-body">
-              <h3>Meta Front-End Developer (In progress)</h3>
+              <h3>Meta Front-End Developer coursework</h3>
               <p class="cert-org">Meta · Coursera</p>
 
               <p class="cert-desc">
@@ -563,7 +606,7 @@
             </div>
           </article>
 
-          <!-- Card 2 -->
+          
           <article class="cert-card">
             <div class="cert-thumb">
               <img
@@ -604,7 +647,7 @@
             </div>
           </article>
 
-          <!-- Card 3 -->
+          
           <article class="cert-card">
             <div class="cert-thumb">
               <img
@@ -655,7 +698,7 @@
         </h2>
 
         <div class="press-layout">
-          <!-- Featured (Latest) -->
+          
           <article class="press-feature">
             <div class="press-feature-image">
               <img
@@ -668,7 +711,7 @@
             <div class="press-feature-body">
               <p class="press-kicker">Latest Press Release</p>
               <h3 id="pressFeaturedTitle">
-                Work-Based Learner Award · Indianapolis Airport Authority
+                2026 Indiana College Work-Based Learner of the Year
               </h3>
 
               <p class="press-meta">
@@ -678,22 +721,13 @@
               </p>
 
               <p class="press-desc" id="pressFeaturedDesc">
-                Official press release by the Indiana Chamber of Commerce
-                officially announcing me as the 2025 Work-Based Learner of the
-                Year Award recipient.
+                The Institute for Workforce Excellence named me the 2026 College Work-Based Learner of the Year for my 2025 internship with Indianapolis Airport Authority.
               </p>
               <p>
-                This prestigious award highlights my dedication to continuous
-                learning, skill development, and impactful contributions in the
-                workplace.
+                The award recognizes a practical software engineering contribution: a centralized key-management system that improved efficiency by up to 90%, according to the airport’s announcement.
               </p>
 
-              <!-- <div class="press-tags" id="pressFeaturedTags">
-                <span class="badge">ASP.NET</span>
-                <span class="badge">SQL Server</span>
-                <span class="badge">Dashboards</span>
-                <span class="badge">Automation</span>
-              </div> -->
+              
 
               <div class="press-actions">
                 <a
@@ -709,111 +743,36 @@
             </div>
           </article>
 
-          <!-- Previous releases (2x2 grid) -->
+          
           <aside class="press-grid-wrap">
             <div class="press-grid-header">
               <h4>Previous</h4>
-              <p>Tap to preview</p>
+              <p>Read official announcements</p>
             </div>
 
             <div class="press-grid" id="pressGrid">
-              <!-- Thumbnails injected by JS (or you can hardcode them) -->
+              <a class="press-source" href="https://www.ind.com/about/media/media-releases/indy-airport-intern-recognized-for-developing-new-tech-tool"><strong>Indianapolis Airport Authority</strong><span>February 13, 2026 · Project impact</span></a>
+              <a class="press-source" href="https://franklincollege.edu/2026/02/25/18596/"><strong>Franklin College</strong><span>February 25, 2026 · Award announcement</span></a>
+              <a class="press-source" href="https://www.workandlearnindiana.com/impact-awards/archive"><strong>Work and Learn Indiana</strong><span>2026 · Official winners archive</span></a>
+              
             </div>
           </aside>
         </div>
       </section>
 
-      <!-- <section id="projects" class="bento container">
-        <h2>
-          <small>Recent</small>
-          Completed Projects
-        </h2>
-        <div class="bento-grid">
-          <a
-            href="https://www.figma.com/proto/SaTT18h5JCXT19KyEq2Kru/Music-site?node-id=1-2&starting-point-node-id=1%3A2&scaling=scale-down-width&content-scaling=fixed&t=TrOBfoentrDAtq6K-1"
-            class="bento-item"
-          >
-            <img src="./images/musify.png" alt="Musify" width="100%" />
-          </a>
-          <a href="https://atrophybusiness.com/" class="bento-item">
-            <img
-              src="./images/a-trophy-business.png"
-              alt="A Trophy Business"
-              width="100%"
-            />
-          </a>
-          <a href="https://keoramets.github.io/News-Blog/" class="bento-item">
-            <img src="./images/blog.png" alt="Blog" width="100%" />
-          </a>
-          <a
-            href="https://keoramets.github.io/Huddle-landing-page-with-a-single-introductory-section/"
-            class="bento-item"
-          >
-            <img src="./images/huddle.png" alt="huddle" width="100%" />
-          </a>
-          <a href="https://keoramets.github.io/deep-sea/" class="bento-item">
-            <img src="./images/sea.png" alt="Sea" width="100%" />
-          </a>
-          <a
-            href="https://xd.adobe.com/view/1a1cd1fa-4609-4303-ab58-2fab8a97314c-4f4f/"
-            class="bento-item"
-          >
-            <img src="./images/home.png" alt="Home" width="100%" />
-          </a>
-        </div>
-      </section> -->
+      
 
-      <!-- <section id="chat-bot" class="chatbot container">
-        <h2>
-          <small>Talk to me</small>
-        </h2>
-        <div class="chatbot-blue">
-          <div class="chat-info">
-            <h3>Azure AI Chatbot</h3>
-            <p>
-              I've put together a chatbot that can help answer some questions
-              you might have about me.
-            </p>
-            <p>
-              You can also download my resume here if you want to take a look at
-              it.
-            </p>
-            <a href="./julius-choga-resume-2025.pdf" class="button black"
-              >Download Resume</a
-            >
-          </div>
-          <div class="chat-box">
-            <div class="scroll-area">
-              <ul class="chat-log">
-                <li>
-                  <span class="avatar">AI</span>
-                  <div class="message">
-                    Hi! I'm a friendly chatbot. How can I help you today?
-                  </div>
-                </li>
-                <li>
-                  <span class="user">User</span>
-                  <div class="message">
-                    I would like to know more about Julius's projects.
-                  </div>
-                </li>
-              </ul>
-            </div>
-            <div class="chat-message">
-              <input
-                type="text"
-                placeholder="Hey Julius what skills are you best at?"
-              />
-              <button class="button black">Send</button>
-            </div>
-          </div>
-        </div>
-      </section> -->
-      <footer class="site-footer">
+      
+      <section id="contact" class="container portfolio-contact">
+        <h2><small>Let's connect</small>Contact &amp; professional links</h2>
+        <p>Interested in frontend, full-stack, backend and aviation technology opportunities, as well as applied AI and enterprise IT.</p>
+        <div class="contact-links"><a class="button black" href="mailto:choganyasha7@gmail.com">Email</a><a class="button blue" href="https://www.linkedin.com/in/julius-choga-2625751b3/">LinkedIn</a><a class="button black" href="https://github.com/keoramets">GitHub</a><a class="button white" href="./julius-choga-resume-2025.pdf">2025 résumé (archive)</a></div>
+        <p class="small-note">The résumé archive is historical; the experience and education sections above reflect more recent updates.</p>
+      </section><footer class="site-footer">
         <div class="footer-container container">
           <div class="footer-left">
-            <h3>Nyasha Choga</h3>
-            <p>Software Engineer · Full-Stack Developer</p>
+            <h3>Julius Choga</h3>
+            <p>Software Engineering · Applied AI · Aviation IT</p>
           </div>
 
           <div class="footer-center">
