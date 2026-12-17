@@ -19,7 +19,7 @@
     <meta property="og:description" content="Award-recognized software development, aviation IT, applied AI research and independent projects." />
     <meta property="og:url" content="https://keoramets.github.io/julius-portfolio-website/" />
     <meta property="og:image" content="https://keoramets.github.io/julius-portfolio-website/images/hero-image.png" />
-    <link rel="stylesheet" href="portfolio-refresh.css" />
+    <link rel="stylesheet" href="portfolio-refresh.css?v=turtle1" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -115,7 +115,7 @@
       <section class="container portfolio-highlights" aria-label="Professional highlights">
         <article><strong>2026</strong><span>Indiana College Work-Based Learner of the Year</span><a href="#press">Award and press</a></article>
         <article><strong>Up to 90%</strong><span>Efficiency improvement reported by the airport for the key-tracking project</span><a href="https://www.ind.com/about/media/media-releases/indy-airport-intern-recognized-for-developing-new-tech-tool">Official announcement</a></article>
-        <article><strong>Applied AI</strong><span>TurtleID · Computer vision research</span><a href="#research">Research progress</a></article>
+        <article><strong>Applied AI</strong><span>TurtleID · Computer vision research</span><a href="#research">Explore TurtleID</a></article>
       </section>
       <section class="logos container">
         <div class="marquee">
@@ -359,24 +359,31 @@
         </div>
       </section>
       <section id="research" class="container portfolio-section">
-        <h2><small>Applied AI &amp; interdisciplinary work</small>Research &amp; Innovation</h2>
-        <p class="section-intro">TurtleID research progress as of December 2026. Stages reflect reported progress, not final evaluation results.</p>
-        <div class="research-grid research-grid-single">
-          <article class="research-card" id="turtleid">
-            <p class="eyebrow">AI Research Fellows · Biology collaboration</p><h3>TurtleID</h3>
-            <span class="stage-label">Active research · dataset and application development</span>
-            <p><strong>Question:</strong> Is a turtle photographed in a new field encounter the same individual as one observed previously?</p>
-            <p>Exploring image matching for individual eastern box turtles using shell appearance. The intended Android workflow supports photographs, encounter metadata, model selection and offline comparison against prior sightings.</p>
-            <h4>Progress and next steps</h4><ol class="stage-list">
-              <li><strong>Defined:</strong> re-identification problem and field workflow.</li>
-              <li><strong>In progress:</strong> literature review and dataset organization.</li>
-              <li><strong>Development:</strong> Android application and model experimentation.</li>
-              <li><strong>Planned:</strong> offline inference integration, accuracy evaluation and field validation.</li>
-            </ol>
-            <h4>Research collaborators</h4><p>Dr. Benjamin O’Neill (biology research lead); Andrew Rosner (AI Research Fellows program); Jessica Mahoney (literature review and documentation support); Andrew Angler (industry AI/ML guidance). My focus is AI research and software development.</p>
-            <div class="project-tags"><span class="tag">Computer vision</span><span class="tag">Android</span><span class="tag">Offline inference</span></div>
-          </article>
-        </div>
+        <h2><small>Franklin College · AI Student Research Fellows</small>Research &amp; Innovation</h2>
+        <article id="turtleid" aria-labelledby="turtle-title">
+          <div class="turtle-field">
+            <img class="turtle-photo" src="https://keoramets.github.io/turtleid-site/assets/photos/turtle-hero.jpg" alt="An eastern box turtle with yellow markings across its shell" loading="lazy" width="1800" height="1125">
+            <span class="turtle-credit">Adobe Stock #518671318</span>
+            <a class="turtle-screen" href="https://keoramets.github.io/turtleid-site/app.html#match-review" aria-label="Explore how TurtleID compares photographs">
+              <img src="https://keoramets.github.io/turtleid-site/assets/screens/match-review.jpg" loading="lazy" width="1000" height="1475" alt="TurtleID’s Android screen showing a new observation and possible matches">
+            </a>
+          </div>
+          <div class="turtle-copy">
+            <p class="turtle-label">Computer vision in the field</p>
+            <h3 id="turtle-title">TurtleID</h3>
+            <p class="turtle-question">Have we seen this turtle before?</p>
+            <p>Every eastern box turtle has a distinctive shell pattern. I built an Android app that compares a new photo with past sightings, even when there’s no cell service.</p>
+            <p>My research tests how reliably the app can narrow the search. A biologist reviews the closest matches and makes the final call.</p>
+            <div class="turtle-links">
+              <a href="https://keoramets.github.io/turtleid-site/">Visit TurtleID <span aria-hidden="true">↗</span></a>
+              <a href="https://keoramets.github.io/turtleid-site/app.html">See the app in action</a>
+            </div>
+            <details>
+              <summary>Research collaborators</summary>
+              <p>Dr. Benjamin O’Neill led the biology research. Andrew Rosner supported the fellowship, Jessica Mahoney helped with the literature review and documentation, and Andrew Angler advised on machine learning.</p>
+            </details>
+          </div>
+        </article>
       </section>
       <section class="projects container" id="projects">
         <h2>
@@ -474,7 +481,7 @@
             <div class="project-tags"><span class="tag">ASP.NET MVC</span><span class="tag">Retrieval-augmented generation</span><span class="tag">SQL Server</span></div>
             <p class="small-note">Public overview only. Internal documents, data, screenshots and system details are not shared.</p>
           </article>
-<article class="portfolio-project" data-category="ai frontend"><p class="eyebrow">AI Research Fellows · In development</p><h3>TurtleID</h3><p>Field capture, encounter metadata and offline image comparison for individual turtle identification. Evaluation is planned.</p><div class="project-tags"><span class="tag">Computer vision</span><span class="tag">Android</span><span class="tag">Offline AI</span></div><a class="project-link" href="#turtleid">Read more</a></article>
+<article class="portfolio-project" data-category="ai frontend"><p class="eyebrow">AI Research Fellows · In development</p><h3>TurtleID</h3><p>Photograph a box turtle, compare its shell with earlier sightings and review possible matches on an Android device, all offline.</p><div class="project-tags"><span class="tag">Computer vision</span><span class="tag">Android</span><span class="tag">Offline AI</span></div><a class="project-link" href="#turtleid">Explore the research</a></article>
 
 
 

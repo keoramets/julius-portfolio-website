@@ -53,6 +53,41 @@ main section[id] { scroll-margin-top: 24px; }
 }
 @media(prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } .logos .track { animation: none !important; } }
 
-/* A single featured research entry should fill a comfortable reading width. */
-.research-grid.research-grid-single { grid-template-columns: minmax(0, 1fr); max-width: 960px; margin: 0 auto; }
 .portfolio-project .small-note { margin-top: 14px; margin-bottom: 0; font-size: .8rem; color: #526477; }
+
+/* TurtleID field study */
+#turtleid {
+  display: grid;
+  grid-template-columns: 46% 1fr;
+  max-width: 1240px;
+  margin: 0 auto;
+  border-radius: 26px;
+  background: #f2f8fc;
+  overflow: hidden;
+  scroll-margin-top: 24px;
+}
+.turtle-field { position: relative; min-width: 0; }
+.turtle-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 55% center; }
+.turtle-credit { position: absolute; bottom: 12px; left: 14px; font-size: 11px; color: white; background: #102119b8; border-radius: 5px; padding: 3px 7px; }
+.turtle-screen { position: absolute; width: 40%; right: -9%; bottom: 8%; border: 7px solid #172328; background: #172328; border-radius: 18px; box-shadow: 0 14px 32px #071d2940; transition: transform .2s ease; }
+.turtle-screen img { display: block; width: 100%; height: auto; border-radius: 11px; }
+@media (prefers-reduced-motion:no-preference) { .turtle-screen:hover { transform: translateY(-5px); } }
+.turtle-copy { padding: clamp(32px,4vw,58px) 8% clamp(30px,3vw,44px) 15%; color: #384e60; font-size: 1rem; line-height: 1.6; }
+.turtle-copy .turtle-label { text-transform: uppercase; font-weight: 700; letter-spacing: .1em; font-size: .76rem; color: #21664c; }
+.turtle-copy h3 { font-size: clamp(2.5rem,4vw,3.5rem); letter-spacing: -.04em; font-weight: 700; margin: 8px 0 20px; }
+.turtle-question { font-weight: 700; color: #203849; font-size: clamp(1.12rem,1.5vw,1.35rem); line-height: 1.3; }
+.turtle-copy p + p, .turtle-copy details p { margin-top: 12px; }
+.turtle-links { display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; margin: 24px 0 18px; font-size: .95rem; font-weight: 600; }
+.turtle-links a { color: #075b9d; text-decoration: underline; text-underline-offset: 4px; }
+.turtle-links a:first-child { padding: 11px 21px; border-radius: 10px; background: #086cb9; color: white; text-decoration: none; }
+.turtle-links a:first-child:hover { background: #144872; }
+.turtle-links span { margin-left: 6px; }
+.turtle-copy details { color: #465e70; font-size: .87rem; }
+.turtle-copy summary { cursor: pointer; width: fit-content; font-weight: 600; }
+@media (max-width: 880px) {
+  #turtleid { grid-template-columns: 1fr; max-width: 620px; border-radius: 20px; }
+  .turtle-field { aspect-ratio: 1.52; }
+  .turtle-screen { right: 5%; width: 36%; bottom: -9%; border-width: 5px; border-radius: 14px; }
+  .turtle-copy { padding: 10% 6% 26px; }
+  .turtle-credit { font-size: 10px; left: 8px; bottom: 8px; }
+}
