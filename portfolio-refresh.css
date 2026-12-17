@@ -87,7 +87,10 @@ main section[id] { scroll-margin-top: 24px; }
 @media (max-width: 880px) {
   #turtleid { grid-template-columns: 1fr; max-width: 620px; border-radius: 20px; }
   .turtle-field { aspect-ratio: 1.52; }
-  .turtle-screen { right: 5%; width: 36%; bottom: -9%; border-width: 5px; border-radius: 14px; }
+  .turtle-screen { left: 5%; right: auto; width: 34%; bottom: -9%; border-width: 5px; border-radius: 14px; }
   .turtle-copy { padding: 10% 6% 26px; }
-  .turtle-credit { font-size: 10px; left: 8px; bottom: 8px; }
+  #turtleid .turtle-credit { display: block; font-size: 10px; right: 8px; left: auto; bottom: 8px; }
+  #turtleid .turtle-links span { display: inline; }
+  #research { padding-inline: 0; }
+  #research h2 { padding-inline: 4px; }
 }
