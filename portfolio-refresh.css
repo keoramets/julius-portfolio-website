@@ -11,8 +11,14 @@ main section[id] { scroll-margin-top: 24px; }
 :focus-visible { outline: 3px solid #075b9d; outline-offset: 4px; }
 .portfolio-highlights, .research-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
 .portfolio-highlights article { display: flex; flex-direction: column; gap: 8px; border: 1px solid #d5e4ef; background: #f2f8fc; border-radius: 20px; padding: 22px; }
-.portfolio-highlights strong { font-size: clamp(1.6rem, 3vw, 2.4rem); color: #144872; line-height: 1.15; }
-.portfolio-highlights span, .portfolio-highlights a { font-size: .95rem; }
+.portfolio-highlights h3 { margin: 0; font-size: clamp(1.2rem, 1.85vw, 1.65rem); color: #144872; line-height: 1.2; font-weight: 700; }
+.portfolio-highlights p, .portfolio-highlights a { font-size: .95rem; line-height: 1.5; }
+.portfolio-highlights p { color: #384e60; margin: 0 0 4px; }
+.portfolio-highlights a { margin-top: auto; align-self: flex-start; }
+@media (max-width: 880px) {
+  main > .portfolio-highlights { grid-template-columns: 1fr; padding-inline: 0; gap: 12px; }
+  .portfolio-highlights article { padding: 18px; }
+}
 .portfolio-highlights a, .project-link { color: #075b9d; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 .portfolio-section h2, .portfolio-contact h2 { font-size: clamp(2rem, 4vw, 3.4rem); }
 .portfolio-section h2 small, .portfolio-contact h2 small { font-size: .82rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; margin-bottom: .6rem; }
@@ -81,7 +87,6 @@ main section[id] { scroll-margin-top: 24px; }
 .turtle-links a { color: #075b9d; text-decoration: underline; text-underline-offset: 4px; }
 .turtle-links a:first-child { padding: 11px 21px; border-radius: 10px; background: #086cb9; color: white; text-decoration: none; }
 .turtle-links a:first-child:hover { background: #144872; }
-.turtle-links span { margin-left: 6px; }
 .turtle-copy details { color: #465e70; font-size: .87rem; }
 .turtle-copy summary { cursor: pointer; width: fit-content; font-weight: 600; }
 @media (max-width: 880px) {
@@ -90,7 +95,6 @@ main section[id] { scroll-margin-top: 24px; }
   .turtle-screen { left: 5%; right: auto; width: 34%; bottom: -9%; border-width: 5px; border-radius: 14px; }
   .turtle-copy { padding: 10% 6% 26px; }
   #turtleid .turtle-credit { display: block; font-size: 10px; right: 8px; left: auto; bottom: 8px; }
-  #turtleid .turtle-links span { display: inline; }
   #research { padding-inline: 0; }
   #research h2 { padding-inline: 4px; }
 }
